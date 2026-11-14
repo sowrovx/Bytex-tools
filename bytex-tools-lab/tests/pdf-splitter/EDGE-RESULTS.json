@@ -1,0 +1,20 @@
+[
+  {
+    "port": 8000,
+    "drag_drop_and_multiple_file_rejection": "passed",
+    "old_download_URL_revoked": "passed",
+    "modal_keyboard_focus_and_canvas_cleanup": "passed",
+    "reset_cleanup": "passed",
+    "nested_mobile_tools_navigation": "standalone directory checked in main suite",
+    "page_errors": []
+  },
+  {
+    "port": 8001,
+    "drag_drop_and_multiple_file_rejection": "passed",
+    "old_download_URL_revoked": "passed",
+    "modal_keyboard_focus_and_canvas_cleanup": "passed",
+    "reset_cleanup": "passed",
+    "nested_mobile_tools_navigation": "passed",
+    "page_errors": []
+  }
+]

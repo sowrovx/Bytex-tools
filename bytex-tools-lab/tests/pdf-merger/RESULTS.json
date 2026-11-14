@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "port": 8000,
+      "checks": "all passed",
+      "verified_outputs": 6,
+      "browser": "153.0.8010.12"
+    },
+    {
+      "port": 8001,
+      "checks": "all passed",
+      "verified_outputs": 6,
+      "browser": "153.0.8010.12"
+    }
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "missing_assets": [],
+  "remote_requests": []
+}

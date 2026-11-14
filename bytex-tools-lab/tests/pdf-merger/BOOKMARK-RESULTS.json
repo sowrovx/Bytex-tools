@@ -1,0 +1,20 @@
+[
+  {
+    "port": 8000,
+    "verified_pages": 5,
+    "order_geometry_text_and_rendered_pixels": "passed",
+    "output_bookmarks": "omitted with notices",
+    "duplicate_warning_and_reset": "passed",
+    "revised_feature_policy": "passed",
+    "console_errors": []
+  },
+  {
+    "port": 8001,
+    "verified_pages": 5,
+    "order_geometry_text_and_rendered_pixels": "passed",
+    "output_bookmarks": "omitted with notices",
+    "duplicate_warning_and_reset": "passed",
+    "revised_feature_policy": "passed",
+    "console_errors": []
+  }
+]

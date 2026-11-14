@@ -1,0 +1,30 @@
+[
+  {
+    "port": 8000,
+    "uploads_order_duplicates_and_validation": "passed",
+    "all_EXIF_orientations_and_mirrors": "passed",
+    "original_JPEG_bytes": "preserved and verified",
+    "transparency_and_color_conversions": "passed",
+    "all_page_sizes_orientations_margins_and_bounds": "passed",
+    "preview_export_agreement": "passed",
+    "mobile_theme_keyboard_navigation": "passed",
+    "local_only_processing": "passed",
+    "console_errors": [],
+    "missing_assets": [],
+    "remote_requests": []
+  },
+  {
+    "port": 8001,
+    "uploads_order_duplicates_and_validation": "passed",
+    "all_EXIF_orientations_and_mirrors": "passed",
+    "original_JPEG_bytes": "preserved and verified",
+    "transparency_and_color_conversions": "passed",
+    "all_page_sizes_orientations_margins_and_bounds": "passed",
+    "preview_export_agreement": "passed",
+    "mobile_theme_keyboard_navigation": "passed",
+    "local_only_processing": "passed",
+    "console_errors": [],
+    "missing_assets": [],
+    "remote_requests": []
+  }
+]

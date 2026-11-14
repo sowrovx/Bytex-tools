@@ -1,0 +1,44 @@
+Modified relative to website repository:
+  index.html
+
+Added:
+  IMAGE-TOOL-INTEGRATION.md
+  assets/fonts/Funnel-Display-OFL.txt
+  assets/fonts/Mona-Sans-OFL.txt
+  assets/js/site-shell.js
+  tests/CHANGED-FILES.txt
+  tests/RESULTS.md
+  tests/TARGET-SIZE-BYTES.json
+  tests/TARGET-SIZE-RESULTS.md
+  tests/screenshots/1440-dark.png
+  tests/screenshots/1440-light.png
+  tests/screenshots/320-dark.png
+  tests/screenshots/320-light.png
+  tests/screenshots/390-dark.png
+  tests/screenshots/390-light.png
+  tests/screenshots/home-1440-dark.png
+  tests/screenshots/home-1440-light.png
+  tests/screenshots/home-320-dark.png
+  tests/screenshots/home-320-light.png
+  tests/screenshots/home-390-dark.png
+  tests/screenshots/home-390-light.png
+  tests/screenshots/target-8000-1440.png
+  tests/screenshots/target-8000-320.png
+  tests/screenshots/target-8000-390.png
+  tests/screenshots/target-8001-1440.png
+  tests/screenshots/target-8001-320.png
+  tests/screenshots/target-8001-390.png
+  tests/screenshots/tool-1440-dark.png
+  tests/screenshots/tool-1440-light.png
+  tests/screenshots/tool-320-dark.png
+  tests/screenshots/tool-320-light.png
+  tests/screenshots/tool-390-dark.png
+  tests/screenshots/tool-390-light.png
+  tests/site_checks.py
+  tests/target_size_checks.py
+  tests/tool_checks.py
+  tools/image-resizer/compression-worker.js
+  tools/image-resizer/image-processing.js
+  tools/image-resizer/index.html
+  tools/image-resizer/tool.css
+  tools/image-resizer/ui.js

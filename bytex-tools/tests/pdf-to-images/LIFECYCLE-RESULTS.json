@@ -1,0 +1,20 @@
+[
+  {
+    "port": 8000,
+    "36_and_600_DPI_actual_dimensions": "passed",
+    "PDF_JavaScript_inert": "passed",
+    "ZIP_worker_cancel_and_retry": "passed; third-page failure discards partial ZIP",
+    "repeated_exports_worker_count": "one document worker; zero after reset",
+    "ZIP_byte_guard": "passed at reduced threshold",
+    "lazy_thumbnails": "visible rendering and <=24 cache / 40000 pixels verified"
+  },
+  {
+    "port": 8001,
+    "36_and_600_DPI_actual_dimensions": "passed",
+    "PDF_JavaScript_inert": "passed",
+    "ZIP_worker_cancel_and_retry": "passed; third-page failure discards partial ZIP",
+    "repeated_exports_worker_count": "one document worker; zero after reset",
+    "ZIP_byte_guard": "passed at reduced threshold",
+    "lazy_thumbnails": "visible rendering and <=24 cache / 40000 pixels verified"
+  }
+]

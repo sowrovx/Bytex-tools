@@ -1,0 +1,30 @@
+[
+  {
+    "port": 8000,
+    "selection_and_ranges": "passed",
+    "PDF_and_ZIP_fidelity": "passed",
+    "failure_reset_and_replacement": "passed",
+    "lazy_preview_initial_canvases": 8,
+    "cached_thumbnail_max": 24,
+    "mobile_theme_keyboard_and_navigation": "passed",
+    "offline_export": "passed",
+    "page_console_errors": [],
+    "missing_assets": [],
+    "remote_requests": [],
+    "failed_requests": []
+  },
+  {
+    "port": 8001,
+    "selection_and_ranges": "passed",
+    "PDF_and_ZIP_fidelity": "passed",
+    "failure_reset_and_replacement": "passed",
+    "lazy_preview_initial_canvases": 8,
+    "cached_thumbnail_max": 24,
+    "mobile_theme_keyboard_and_navigation": "passed",
+    "offline_export": "passed",
+    "page_console_errors": [],
+    "missing_assets": [],
+    "remote_requests": [],
+    "failed_requests": []
+  }
+]

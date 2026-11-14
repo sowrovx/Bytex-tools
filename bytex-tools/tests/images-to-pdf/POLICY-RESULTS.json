@@ -1,0 +1,28 @@
+[
+  {
+    "port": 8000,
+    "count_file_and_total_input_limits": "passed",
+    "per_image_and_total_pixel_workload": "passed",
+    "generation_error_cancel_and_retry": "passed",
+    "reset_during_pending_read": "passed",
+    "old_output_URL_revoked": "passed",
+    "drag_drop_MIME_and_safe_text": "passed",
+    "conversion_cache_reuse": "passed",
+    "PDF_output_guard": "passed with reduced test threshold",
+    "existing_tools_regression": "Image Resizer target size, PDF Merger, PDF Splitter passed",
+    "page_errors": []
+  },
+  {
+    "port": 8001,
+    "count_file_and_total_input_limits": "passed",
+    "per_image_and_total_pixel_workload": "passed",
+    "generation_error_cancel_and_retry": "passed",
+    "reset_during_pending_read": "passed",
+    "old_output_URL_revoked": "passed",
+    "drag_drop_MIME_and_safe_text": "passed",
+    "conversion_cache_reuse": "passed",
+    "PDF_output_guard": "passed with reduced test threshold",
+    "existing_tools_regression": "Image Resizer target size, PDF Merger, PDF Splitter passed",
+    "page_errors": []
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "port": 8000,
+    "selection_settings_rendered_images_and_ZIP": "passed",
+    "encryption_and_unsupported_features": "rejected as expected",
+    "fonts_forms_rotation_crop_user_units_transparency": "passed",
+    "large_document_and_repeated_exports": "passed",
+    "responsive_themes_navigation_local_only": "passed",
+    "console_errors": [],
+    "missing_assets": [],
+    "external_requests": []
+  },
+  {
+    "port": 8001,
+    "selection_settings_rendered_images_and_ZIP": "passed",
+    "encryption_and_unsupported_features": "rejected as expected",
+    "fonts_forms_rotation_crop_user_units_transparency": "passed",
+    "large_document_and_repeated_exports": "passed",
+    "responsive_themes_navigation_local_only": "passed",
+    "console_errors": [],
+    "missing_assets": [],
+    "external_requests": []
+  }
+]

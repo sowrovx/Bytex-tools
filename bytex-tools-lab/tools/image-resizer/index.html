@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Resize and convert JPG, PNG and WebP images privately in your browser with ByteX."><meta name="theme-color" content="#161616"><title>Image Resizer & Converter — ByteX</title><link rel="icon" href="../../assets/images/brand/favicon-32.png"><link rel="stylesheet" href="../../assets/css/template.css"><link rel="stylesheet" href="../../assets/css/bytex.css"><link rel="stylesheet" href="tool.css"><script defer src="../../assets/js/site-shell.js"></script><script defer src="image-processing.js"></script><script defer src="ui.js"></script></head><body class="site-theme tool-page" id="top"><a class="tool-skip" href="#main">Skip to image tool</a>
+    <div class="navbar navbar-expand-lg">
+      <div class="page-layout header-layout">
+        <div class="layout-block header-row layout-flex layout-boxed layout-container layout-parent layout-loaded">
+          <div class="layout-inner">
+
+            <!-- Header logo. Two images: one per theme.
+                 KEEP classes "logo-light" (shown on the DARK theme) and "logo-dark" (shown on the LIGHT theme). -->
+            <div class="layout-block header-logo-column layout-full layout-flex layout-container layout-loaded">
+              <div class="layout-block header-logo widget-width-initial widget">
+                <div class="widget-content">
+                  <a href="../../index.html#top" class="logo" aria-label="ByteX — back to top">
+                    <!-- EDIT: white logo for the dark theme. -->
+                    <img src="../../assets/images/brand/bytex-logo-white-transparent.png" alt="ByteX" class="logo-light" width="600" height="212" decoding="async" loading="eager">
+                    <!-- EDIT: pink logo for the light theme. -->
+                    <img src="../../assets/images/brand/bytex-logo-red-transparent.png" alt="ByteX" class="logo-dark" width="600" height="220" decoding="async" loading="eager">
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- START: Desktop navigation
+                 EDIT: labels and href values. Items with a submenu open on hover/focus.
+                 Mirror every change in the full-screen/mobile menu further down. -->
+            <div class="layout-block header-menu-column layout-full layout-flex layout-container layout-loaded">
+              <div class="layout-block header-menu widget">
+                <div class="widget-content">
+                  <div class="navbar-expand-lg">
+                    <div class="collapse navbar-collapse justify-content-center">
+                      <ul id="menu-top-menu" class="navbar-nav" aria-label="Main navigation">
+                        <li class="menu-item-has-children nav-item dropdown">
+                          <a class="nav-link dropdown-toggle" href="../../index.html#top"><span class="rolling-text">Home</span></a>
+                          <ul class="sub-menu dropdown-menu">
+                            <li><a class="nav-link dropdown-item" href="../../index.html#top">Back to top</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#solutions">What we offer</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#vision">Why ByteX</a></li>
+                          </ul>
+                        </li>
+                        <li class="menu-item-has-children nav-item dropdown">
+                          <a class="nav-link dropdown-toggle" href="../../index.html#about"><span class="rolling-text">About</span></a>
+                          <ul class="sub-menu dropdown-menu">
+                            <li><a class="nav-link dropdown-item" href="../../index.html#about">About ByteX</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#team">Our team</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#leadership">Leadership</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#approach">Our approach</a></li>
+                          </ul>
+                        </li>
+                        <li class="menu-item-has-children nav-item dropdown">
+                          <a class="nav-link dropdown-toggle" href="../../index.html#services"><span class="rolling-text">Services</span></a>
+                          <ul class="sub-menu dropdown-menu">
+                            <li><a class="nav-link dropdown-item" href="../../index.html#services">Our services</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#solutions">What we offer</a></li>
+                          </ul>
+                        </li>
+                        <li class="menu-item-has-children nav-item dropdown">
+                          <a class="nav-link dropdown-toggle" href="../../index.html#roadmap"><span class="rolling-text">Roadmap</span></a>
+                          <ul class="sub-menu dropdown-menu">
+                            <li><a class="nav-link dropdown-item" href="../../index.html#roadmap">Short-term priorities</a></li>
+                            <li><a class="nav-link dropdown-item" href="../../index.html#vision">Vision &amp; purpose</a></li>
+                          </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="../" aria-current="page"><span class="rolling-text">Tools</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="../../index.html#contact"><span class="rolling-text">Contact</span></a></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- END: Desktop navigation -->
+
+            <div class="layout-block header-actions layout-full layout-flex layout-container layout-loaded">
+
+              <!-- Theme button (dark/light). KEEP class "theme-icon"; main.js updates its aria attributes. -->
+              <div class="layout-block header-theme-toggle widget">
+                <div class="widget-content">
+                  <div class="dark-mode-icon">
+                    <button type="button" class="theme-icon" aria-label="Switch to light theme" aria-pressed="false">
+                      <i aria-hidden="true" class="far fa-moon moon"></i>
+                      <i aria-hidden="true" class="far fa-sun sun"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Menu button (three lines). KEEP its classes, aria-controls and aria-expanded. -->
+              <div class="layout-block header-menu-toggle widget">
+                <div class="widget-content">
+                  <div class="topnav ml-auto">
+                    <div class="menu-icon navbar-menu-btn cursor-pointer" role="button" tabindex="0" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation-panel">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 50 50" aria-hidden="true"><path d="M 3 9 A 1.0001 1.0001 0 1 0 3 11 L 47 11 A 1.0001 1.0001 0 1 0 47 9 L 3 9 z M 3 24 A 1.0001 1.0001 0 1 0 3 26 L 47 26 A 1.0001 1.0001 0 1 0 47 24 L 3 24 z M 3 39 A 1.0001 1.0001 0 1 0 3 41 L 47 41 A 1.0001 1.0001 0 1 0 47 39 L 3 39 z"></path></svg>
+                    </div>
+                  </div>
+
+                  <!-- START: Full-screen / mobile menu
+                       KEEP: id="navigation-panel", aria-hidden and inert (main.js opens/closes it). -->
+                  <div class="hamenu" id="navigation-panel" aria-label="Navigation menu" aria-hidden="true" inert="">
+                    <div class="close-menu cursor-pointer" role="button" tabindex="0" aria-label="Close navigation menu">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 50 50" aria-hidden="true"><path d="M 9.15625 6.3125 L 6.3125 9.15625 L 22.15625 25 L 6.21875 40.96875 L 9.03125 43.78125 L 25 27.84375 L 40.9375 43.78125 L 43.78125 40.9375 L 27.84375 25 L 43.6875 9.15625 L 40.84375 6.3125 L 25 22.15625 Z"></path></svg>
+                    </div>
+                    <div class="d-flex">
+                      <div class="menu-links">
+                        <!-- EDIT: same items as the desktop menu. For each top item, also change data-text to match its label. -->
+                        <ul id="menu-top-menu-1" class="main-menu rest">
+                          <li class="menu-item-has-children">
+                            <a class="link dmenu dmenu-children" href="../../index.html#top" aria-label="Home"><span class="fill-text" data-text="Home">Home</span><i></i></a>
+                            <ul class="sub-menu">
+                              <li><a href="../../index.html#top">Back to top</a></li>
+                              <li><a href="../../index.html#solutions">What we offer</a></li>
+                              <li><a href="../../index.html#vision">Why ByteX</a></li>
+                            </ul>
+                          </li>
+                          <li class="menu-item-has-children">
+                            <a class="link dmenu dmenu-children" href="../../index.html#about" aria-label="About"><span class="fill-text" data-text="About">About</span><i></i></a>
+                            <ul class="sub-menu">
+                              <li><a href="../../index.html#about">About ByteX</a></li>
+                              <li><a href="../../index.html#team">Our team</a></li>
+                              <li><a href="../../index.html#leadership">Leadership</a></li>
+                              <li><a href="../../index.html#approach">Our approach</a></li>
+                            </ul>
+                          </li>
+                          <li class="menu-item-has-children">
+                            <a class="link dmenu dmenu-children" href="../../index.html#services" aria-label="Services"><span class="fill-text" data-text="Services">Services</span><i></i></a>
+                            <ul class="sub-menu">
+                              <li><a href="../../index.html#services">Our services</a></li>
+                              <li><a href="../../index.html#solutions">What we offer</a></li>
+                            </ul>
+                          </li>
+                          <li class="menu-item-has-children">
+                            <a class="link dmenu dmenu-children" href="../../index.html#roadmap" aria-label="Roadmap"><span class="fill-text" data-text="Roadmap">Roadmap</span><i></i></a>
+                            <ul class="sub-menu">
+                              <li><a href="../../index.html#roadmap">Short-term priorities</a></li>
+                              <li><a href="../../index.html#vision">Vision &amp; purpose</a></li>
+                            </ul>
+                          </li>
+                          <li><a class="link dmenu" href="../" aria-current="page" aria-label="Tools"><span class="fill-text" data-text="Tools">Tools</span></a></li>
+                          <li><a class="link dmenu" href="../../index.html#contact" aria-label="Contact"><span class="fill-text" data-text="Contact">Contact</span></a></li>
+                        </ul>
+                      </div>
+
+                      <!-- Menu side panel (hidden on small screens). EDIT: text, image and contact details. -->
+                      <div class="cont-info md-hide">
+                        <div class="trans">
+                          <div class="mil-text">
+                            <div>ByteX is a student-led technology, innovation and solutions initiative at Albukhary International University (AIU), Malaysia.</div>
+                          </div>
+                          <div class="fit-img h-250px o-hidden mt-30px">
+                            <!-- EDIT: panel image. This is the supplied ByteX logo artwork. -->
+                            <img src="../../assets/images/brand/bytex-logo-red-panel.jpg" alt="ByteX logo" width="1536" height="1024" decoding="async" loading="lazy">
+                          </div>
+                          <div class="row">
+                            <div class="col-md-7">
+                              <div class="item mt-30px">
+                                <div class="fs-14 text-uppercase opacity-7 mb-20px"><span> Find us </span></div>
+                                <!-- EDIT CONTACT DETAILS: these also appear in the footer. Keep both copies the same. -->
+                                <div class="h6 menu-contact-line">
+                                  <div>
+                                    AIU, Malaysia<br>
+                                    <a href="mailto:bytex.my@gmail.com">bytex.my@gmail.com</a><br>
+                                    <a href="https://www.bytex.my" target="_blank" rel="noopener noreferrer">www.bytex.my</a>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col-md-5">
+                              <div class="item mt-30px text-align-right">
+                                <!-- EDIT SOCIAL LINKS (also in the footer). Facebook is not listed because no page URL has been supplied yet. -->
+                                <ul class="rest">
+                                  <li class="hover-this cursor-pointer mb-10px">
+                                    <a target="_blank" href="https://www.instagram.com/bytex.my/" class="hover-anim" rel="noopener noreferrer"><span> Instagram </span></a>
+                                  </li>
+                                  <li class="hover-this cursor-pointer mb-10px">
+                                    <a href="mailto:bytex.my@gmail.com" class="hover-anim"><span> Email </span></a>
+                                  </li>
+                                </ul>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- END: Full-screen / mobile menu -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<div class="bx-tool"><main id="main"><div class="intro"><p class="eyebrow">BYTEX TOOLS / 001</p><h1>Small file.<br><span>Big possibilities.</span></h1><p class="subtitle">Image Resizer & Converter</p><p class="muted">The right size. The right format. All in your browser.</p></div>
+<div class="workspace"><section class="panel source"><div class="section-heading"><h2><span class="step">01</span> Your image</h2><span class="badge">100% local</span></div><button class="dropzone" id="drop" type="button" aria-describedby="limits"><span class="upload-icon" aria-hidden="true">↥</span><strong>Drop an image here</strong><span>or click to choose a file</span><span class="muted">JPG · PNG · WebP</span></button><input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden><div id="original" hidden><div class="image-stage"><img id="source-preview" alt="Original image preview"></div><p id="filename" class="filename"></p><p id="source-info" class="muted"></p><button id="replace" type="button">Choose another image</button></div><p id="limits" class="fine">Up to 20 MiB per file and 40 megapixels. Output: 1–8,192 px per side, up to 16 megapixels. Limits help keep browser memory use manageable.</p></section>
+<section class="panel settings"><h2><span class="step">02</span> Make it fit</h2><form id="form"><fieldset id="controls" disabled><legend class="sr-only">Output settings</legend><div class="dimensions"><label>Width <span class="muted">(px)</span><input id="width" type="number" min="1" max="8192" step="1" required inputmode="numeric"></label><span aria-hidden="true">×</span><label>Height <span class="muted">(px)</span><input id="height" type="number" min="1" max="8192" step="1" required inputmode="numeric"></label></div><label class="check"><input id="lock" type="checkbox" checked> Lock aspect ratio</label><div class="presets" role="group" aria-label="Size presets"><button type="button" data-scale=".25">25%</button><button type="button" data-scale=".5">50%</button><button type="button" data-scale=".75">75%</button><button type="button" data-scale="1">100%</button></div><label class="field">Export format<select id="format"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></label><label class="check"><input id="limit-size" type="checkbox"> Limit file size</label>
+<div id="target-settings" class="field" hidden><p class="fine" id="target-help">The target is a maximum, not an exact size. 1 KB = 1,000 bytes; 1 MB = 1,000,000 bytes.</p><div class="target-presets" role="group" aria-label="Target file size presets"><button type="button" data-bytes="50000">50 KB</button><button type="button" data-bytes="100000">100 KB</button><button type="button" data-bytes="200000">200 KB</button><button type="button" data-bytes="500000">500 KB</button><button type="button" data-bytes="1000000">1 MB</button></div><div class="target-custom"><label for="target-value">Custom maximum<input id="target-value" type="number" value="100" min="0.001" max="20000" step="any" inputmode="decimal" aria-describedby="target-help"></label><label for="target-unit">Unit<select id="target-unit"><option value="1000">KB</option><option value="1000000">MB</option></select></label></div><label class="check"><input id="allow-decrease" type="checkbox"> Allow dimensions to decrease</label><p class="fine">Off by default. If needed, reduce both dimensions proportionally, with up to 12 size attempts and 45 seconds of processing. Custom maximum: 20 MB.</p></div>
+<p id="quality-note" class="fine" hidden>Quality is managed automatically to find the highest whole-percent setting that fits your maximum. The manual quality slider is disabled.</p><p id="png-note" class="fine" hidden>PNG has no lossy quality setting. To reduce its size, allow dimensions to decrease or select JPG/WebP above. Formats never switch automatically; PNG/WebP preserve transparency.</p>
+<div id="quality-row" class="field"><label for="quality">Quality <output id="quality-value" for="quality">90%</output></label><input id="quality" type="range" min="1" max="100" value="90"></div><div id="background-row" class="field"><label for="background">JPG background color</label><div class="color-row"><input id="background" type="color" value="#ffffff"><span class="fine">Replaces transparent areas. Default: white.</span></div></div><button class="primary generate" type="submit" id="generate">Generate image <span aria-hidden="true">↗</span></button></fieldset></form></section></div>
+<p id="status" role="status" aria-live="polite" aria-atomic="true">Choose an image to get started.</p><section id="result" class="panel result" hidden aria-labelledby="result-title"><div class="section-heading"><h2 id="result-title"><span class="step">03</span> Ready to go</h2><span class="badge">Preview before download</span></div><div class="result-layout"><div class="image-stage"><img id="output-preview" alt="Generated image preview"></div><div><p id="output-name" class="filename"></p><p id="output-info" class="muted"></p><p id="output-summary" class="fine"></p><a id="download" class="primary" download>Download image ↓</a></div></div></section><div class="bottom"><p class="fine">Your image stays on your device. No uploads. No sign-up.</p><button id="reset" type="button" disabled>Reset tool ↺</button></div></main></div>        <footer id="contact">
+          <div class="page-layout footer-layout">
+
+            <!-- Small moving line at the top of the footer. EDIT: keep BOTH copies identical. -->
+            <div class="layout-block footer-marquee-section layout-flex layout-boxed layout-container layout-parent layout-loaded" aria-hidden="true">
+              <div class="layout-inner">
+                <div class="layout-block footer-marquee-row layout-full layout-flex layout-container layout-loaded">
+                  <div class="layout-block footer-marquee-column layout-full line-bottom border-color-transparent-white-light layout-flex layout-container layout-loaded">
+                    <div class="layout-block footer-marquee-copy-column layout-full layout-flex layout-container layout-loaded">
+                      <div class="layout-block footer-marquee-copy widget heading-widget"><p class="heading-title">. Technology • Innovation • Solutions</p></div>
+                    </div>
+                    <div class="layout-block footer-marquee-repeat-column layout-full layout-flex layout-container layout-loaded">
+                      <div class="layout-block footer-marquee-repeat widget heading-widget"><p class="heading-title">. Technology • Innovation • Solutions</p></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="layout-block footer-content-section layout-flex layout-boxed layout-container layout-parent layout-loaded">
+              <div class="layout-inner">
+                <div class="layout-block footer-content-row layout-full layout-flex layout-container layout-loaded">
+
+                  <!-- START: Footer left box -->
+                  <div class="layout-block footer-contact-column layout-full fo-box-left layout-flex layout-container layout-loaded">
+                    <div class="layout-block footer-contact-heading layout-full line-bottom border-color-transparent-white-light layout-flex layout-container layout-loaded">
+                      <!-- EDIT: footer headline (<br> = line break). -->
+                      <div class="layout-block footer-contact-title widget">
+                        <div class="widget-content">
+                          <h2 class="mil-title"><span> <span class="opacity-7">Let’s</span> <br> build something useful </span></h2>
+                        </div>
+                      </div>
+                      <!-- EMAIL BUTTON: this is a mailto: link. It opens the visitor's own email app
+                           with a new message to ByteX. It does not send anything by itself.
+                           EDIT: the label, the address and the subject (spaces are written as %20). -->
+                      <div class="layout-block footer-contact-link widget">
+                        <div class="widget-content">
+                          <div>
+                            <a href="mailto:bytex.my@gmail.com?subject=Project%20enquiry%20for%20ByteX" class="text-uppercase fs-14 fw-500 butn-arrow butn-rounded">
+                              <span>Email ByteX</span>
+                              <span class="arrow-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 11.5H17.0635M17.0635 11.5L12.5635 7M17.0635 11.5L12.5635 16"></path></svg>
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M7 11.5H17.0635M17.0635 11.5L12.5635 7M17.0635 11.5L12.5635 16"></path></svg>
+                              </span>
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="layout-block footer-bottom layout-full layout-flex layout-container layout-loaded">
+                      <div class="layout-block footer-brand-column layout-full layout-flex layout-container layout-loaded">
+                        <!-- Footer logo: the pink logo works on both theme backgrounds.
+                             KEEP classes "logo-light" (dark theme) and "logo-dark" (light theme). -->
+                        <div class="layout-block footer-logo widget-width-initial widget">
+                          <div class="widget-content">
+                            <a href="../../index.html#top" class="logo" aria-label="ByteX — back to top">
+                              <img src="../../assets/images/brand/bytex-logo-red-transparent.png" alt="ByteX" class="logo-light" width="600" height="220" decoding="async" loading="lazy">
+                              <img src="../../assets/images/brand/bytex-logo-red-transparent.png" alt="ByteX" class="logo-dark" width="600" height="220" decoding="async" loading="lazy">
+                            </a>
+                          </div>
+                        </div>
+                        <!-- EDIT: motto, contact details and copyright year (typed by hand). -->
+                        <div class="layout-block footer-copyright widget heading-widget">
+                          <p class="heading-title">
+                            Start small. Solve real problems. Create opportunities. Grow sustainably.<br>
+                            <a class="text-link" href="mailto:bytex.my@gmail.com">bytex.my@gmail.com</a> · AIU, Malaysia<br>
+                            © 2026 ByteX. All rights reserved.
+                          </p>
+                        </div>
+                      </div>
+                      <!-- EDIT: footer links. Each href must match a section id on this page. -->
+                      <div class="layout-block footer-links-column layout-full layout-flex layout-container layout-loaded">
+                        <div class="layout-block footer-links widget">
+                          <div class="widget-content">
+                            <nav class="tags-style1" aria-label="Footer navigation">
+                              <a href="../../index.html#services"> services </a>
+                              <a href="../../index.html#solutions"> solutions </a>
+                              <a href="../../index.html#about"> about us </a>
+                              <a href="../../index.html#team"> team </a>
+                              <a href="../../index.html#roadmap"> roadmap </a>
+                            </nav>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- END: Footer left box -->
+
+                  <!-- START: Footer right box (socials + updates form) -->
+                  <div class="layout-block footer-social-column layout-full fo-box-right layout-flex layout-container layout-loaded">
+                    <div class="layout-block footer-social-content layout-full layout-flex layout-container layout-loaded">
+                      <div class="layout-block footer-social-title widget">
+                        <div class="widget-content">
+                          <div class="mil-title"><span> Explore the Socials <br>of ByteX </span></div>
+                        </div>
+                      </div>
+                      <!-- SOCIAL ICONS. EDIT the href of each. The hidden "screen-reader-only" text names the platform.
+                           Also update the social links in the full-screen menu. -->
+                      <div class="layout-block footer-social-icons ui-shape-rounded ui-grid-0 widget social-icons-widget">
+                        <div class="ui-grid" role="list">
+                          <span class="ui-grid-item" role="listitem">
+                            <a class="widget-icon social-icon ui-social-icon-instagram" href="https://www.instagram.com/bytex.my/" target="_blank" rel="noopener noreferrer">
+                              <span class="screen-reader-only">ByteX on Instagram (@bytex.my)</span>
+                              <svg aria-hidden="true" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg>
+                            </a>
+                          </span>
+                          <span class="ui-grid-item" role="listitem">
+                            <a class="widget-icon social-icon ui-social-icon-envelope" href="mailto:bytex.my@gmail.com">
+                              <span class="screen-reader-only">Email ByteX</span>
+                              <svg aria-hidden="true" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"></path></svg>
+                            </a>
+                          </span>
+                          <!-- FACEBOOK (disabled): the brief names a "ByteX" Facebook page but gives no link.
+                               When you have the exact page URL, remove the comment markers around this block
+                               and replace PASTE-FACEBOOK-PAGE-URL-HERE.
+                          <span class="ui-grid-item" role="listitem">
+                            <a class="widget-icon social-icon ui-social-icon-facebook-f" href="PASTE-FACEBOOK-PAGE-URL-HERE" target="_blank" rel="noopener noreferrer">
+                              <span class="screen-reader-only">ByteX on Facebook</span>
+                              <svg aria-hidden="true" viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"></path></svg>
+                            </a>
+                          </span>
+                          -->
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- ===========================================================
+                         UPDATES FORM (template newsletter) — FRONTEND ONLY
+                         ByteX has no mailing-list service yet. Pressing the arrow
+                         checks the email and shows an honest message with an
+                         optional email-draft link (see initNewsletter() in main.js).
+                         Nothing is saved or sent by this website.
+                         KEEP: ids newsletter-form, newsletter-email, newsletter-status.
+                         =========================================================== -->
+                    <div class="layout-block footer-newsletter-column layout-full layout-flex layout-container layout-loaded">
+                      <div class="layout-block footer-newsletter-wrap widget">
+                        <div class="mf-widget-container">
+                          <form id="newsletter-form" class="metform-form-content" aria-label="Get ByteX updates" novalidate>
+                            <div class="metform-form-main-wrapper">
+                              <div class="page-layout ui-558">
+                                <div class="layout-block newsletter-content layout-full layout-flex layout-container layout-parent layout-loaded">
+                                  <!-- EDIT: small heading above the field. -->
+                                  <div class="layout-block newsletter-title-column layout-full layout-flex layout-container layout-loaded">
+                                    <div class="layout-block newsletter-title ui-position-inline-start ui-view-default widget icon-box-widget">
+                                      <div class="icon-box">
+                                        <div class="icon-box-symbol"><span class="widget-icon"><svg aria-hidden="true" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg"><path d="M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"></path></svg></span></div>
+                                        <div class="icon-box-content">
+                                          <div class="icon-box-title"><span>Get updates</span></div>
+                                        </div>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <div class="layout-block newsletter-field-column layout-full layout-flex layout-container layout-loaded">
+                                    <div class="layout-block newsletter-field fo-subscribe widget">
+                                      <div class="mf-input-wrapper">
+                                        <!-- The label is read by screen readers; keep for="newsletter-email" matching the input id. -->
+                                        <label class="screen-reader-only" for="newsletter-email">Your email address</label>
+                                        <input type="email" class="mf-input" id="newsletter-email" name="email" placeholder="Enter your email address" autocomplete="email" required aria-describedby="newsletter-note">
+                                      </div>
+                                    </div>
+                                    <div class="layout-block newsletter-submit ui-absolute widget">
+                                      <div class="mf-btn-wraper">
+                                        <button type="submit" class="metform-btn metform-submit-btn" aria-label="Check email and show update options">
+                                          <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30px" viewBox="0 0 30 30" aria-hidden="true"><g><path style="stroke:none;fill-rule:nonzero;fill:rgb(100%,100%,100%);fill-opacity:1" d="M 3.371094 5.011719 L 3.777344 6.769531 L 5.597656 15 L 3.777344 23.230469 L 3.371094 24.988281 L 5.039062 24.316406 L 25.664062 15.878906 L 27.800781 15 L 25.664062 14.121094 L 5.039062 5.683594 Z M 5.976562 8.113281 L 20.535156 14.0625 L 7.292969 14.0625 Z M 7.292969 15.9375 L 20.535156 15.9375 L 5.976562 21.886719 Z M 7.292969 15.9375"></path></g></svg>
+                                        </button>
+                                      </div>
+                                    </div>
+                                  </div>
+                                  <!-- EDIT: note under the field. -->
+                                  <div class="layout-block newsletter-privacy-column layout-full layout-flex layout-container layout-loaded">
+                                    <div class="layout-block newsletter-privacy widget heading-widget">
+                                      <p class="heading-title" id="newsletter-note">We don’t run a mailing list yet; the arrow offers an email draft instead. Nothing is saved.</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <!-- Messages from main.js appear here. KEEP id, hidden and role="status". -->
+                            <p id="newsletter-status" class="fs-14" role="status" hidden></p>
+                          </form>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- END: Footer right box -->
+
+                </div>
+              </div>
+            </div>
+          </div>
+        </footer>
+</body></html>

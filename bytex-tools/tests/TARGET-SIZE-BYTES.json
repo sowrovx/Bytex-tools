@@ -1,0 +1,242 @@
+[
+  {
+    "port": 8001,
+    "format": "image/jpeg",
+    "target": 50000,
+    "actual": 48720,
+    "quality": 24,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/jpeg",
+    "target": 100000,
+    "actual": 99651,
+    "quality": 59,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/jpeg",
+    "target": 200000,
+    "actual": 198040,
+    "quality": 92,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/jpeg",
+    "target": 500000,
+    "actual": 298780,
+    "quality": 99,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/jpeg",
+    "target": 1000000,
+    "actual": 657804,
+    "quality": 100,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/webp",
+    "target": 50000,
+    "actual": 48460,
+    "quality": 4,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/webp",
+    "target": 100000,
+    "actual": 99322,
+    "quality": 33,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/webp",
+    "target": 200000,
+    "actual": 198104,
+    "quality": 92,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/webp",
+    "target": 500000,
+    "actual": 250164,
+    "quality": 99,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/webp",
+    "target": 1000000,
+    "actual": 674340,
+    "quality": 100,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8001,
+    "format": "image/png",
+    "target": 50000,
+    "actual": 37201,
+    "dimensions": [
+      152,
+      95
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/jpeg",
+    "target": 50000,
+    "actual": 48720,
+    "quality": 24,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/jpeg",
+    "target": 100000,
+    "actual": 99651,
+    "quality": 59,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/jpeg",
+    "target": 200000,
+    "actual": 198040,
+    "quality": 92,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/jpeg",
+    "target": 500000,
+    "actual": 298780,
+    "quality": 99,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/jpeg",
+    "target": 1000000,
+    "actual": 657804,
+    "quality": 100,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/webp",
+    "target": 50000,
+    "actual": 48460,
+    "quality": 4,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/webp",
+    "target": 100000,
+    "actual": 99322,
+    "quality": 33,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/webp",
+    "target": 200000,
+    "actual": 198104,
+    "quality": 92,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/webp",
+    "target": 500000,
+    "actual": 250164,
+    "quality": 99,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/webp",
+    "target": 1000000,
+    "actual": 674340,
+    "quality": 100,
+    "dimensions": [
+      640,
+      400
+    ]
+  },
+  {
+    "port": 8000,
+    "format": "image/png",
+    "target": 50000,
+    "actual": 37201,
+    "dimensions": [
+      152,
+      95
+    ]
+  }
+]

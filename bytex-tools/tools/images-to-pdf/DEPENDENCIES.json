@@ -1,0 +1,10 @@
+{
+  "pdf-lib": {
+    "version": "1.17.1",
+    "source": "../pdf-merger/vendor/pdf-lib-1.17.1.min.js",
+    "license": "../pdf-merger/vendor/LICENSE.pdf-lib.md",
+    "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+  },
+  "reused_filename_utilities": "../pdf-splitter/files.js",
+  "image_decoding": "Native browser createImageBitmap, OffscreenCanvas and PNG encoder; no additional runtime package"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "port": 8000,
+    "form_annotations_and_internal_external_links": "passed",
+    "excluded_page_links_removed": "passed",
+    "ZIP_form_page_fidelity": "passed",
+    "layer_states": "passed",
+    "page_limit_and_four_digit_padding": "passed",
+    "thumbnail_failure_recovery": "passed",
+    "ZIP_byte_guard": "passed",
+    "filename_edges": "passed",
+    "offline_ZIP": "passed",
+    "page_errors": []
+  },
+  {
+    "port": 8001,
+    "form_annotations_and_internal_external_links": "passed",
+    "excluded_page_links_removed": "passed",
+    "ZIP_form_page_fidelity": "passed",
+    "layer_states": "passed",
+    "page_limit_and_four_digit_padding": "passed",
+    "thumbnail_failure_recovery": "passed",
+    "ZIP_byte_guard": "passed",
+    "filename_edges": "passed",
+    "offline_ZIP": "passed",
+    "page_errors": []
+  }
+]

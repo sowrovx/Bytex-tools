@@ -1,0 +1,25 @@
+{
+  "PDF.js": {
+    "version": "6.4.299",
+    "build": "legacy ES module",
+    "root": "../pdf-splitter/vendor/pdfjs-6.4.299/",
+    "license": "../pdf-splitter/vendor/pdfjs-6.4.299/LICENSE",
+    "support": "Retain complete root: cmaps, standard_fonts, wasm, iccs and notices"
+  },
+  "fflate": {
+    "version": "0.8.3",
+    "source": "../pdf-splitter/vendor/fflate-0.8.3.js",
+    "license": "../pdf-splitter/vendor/LICENSE.fflate.txt"
+  },
+  "shared_utilities": [
+    "../pdf-splitter/selection.js",
+    "../pdf-splitter/files.js"
+  ],
+  "sha256": {
+    "../pdf-splitter/vendor/pdfjs-6.4.299/legacy/build/pdf.mjs": "bc51f4874a66e3853189cb5d50aba4b3096afa83ed433b885d293a3d94583cdc",
+    "../pdf-splitter/vendor/pdfjs-6.4.299/legacy/build/pdf.worker.mjs": "bb422f60804477de4a0b09091d8347a916a387755ed1cbad24ccaec1d09c78bf",
+    "../pdf-splitter/vendor/fflate-0.8.3.js": "462ef8041fc970e3615a20a9dd2b2e3047a073b2da729ef4f02b634bba8b7b83",
+    "../pdf-splitter/vendor/DEPENDENCIES.json": "7ffe8232c076d08505c17c700a2d1d014a57952928bf8614519b9dd680676390"
+  },
+  "full_asset_manifest": "../pdf-splitter/vendor/DEPENDENCIES.json"
+}

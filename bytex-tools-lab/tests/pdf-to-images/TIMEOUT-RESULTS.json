@@ -1,0 +1,4 @@
+{
+  "load_watchdog": "passed with test-only 30 ms deadline; late read ignored",
+  "export_watchdog": "passed with test-only 30 ms deadline; selection retained; no partial output"
+}

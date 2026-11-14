@@ -1,0 +1,18 @@
+[
+  {
+    "port": 8000,
+    "Image_Resizer_target_size": "passed",
+    "PDF_Merger_export": "passed",
+    "PDF_Splitter_export": "passed",
+    "Images_to_PDF_export": "passed",
+    "page_errors": []
+  },
+  {
+    "port": 8001,
+    "Image_Resizer_target_size": "passed",
+    "PDF_Merger_export": "passed",
+    "PDF_Splitter_export": "passed",
+    "Images_to_PDF_export": "passed",
+    "page_errors": []
+  }
+]

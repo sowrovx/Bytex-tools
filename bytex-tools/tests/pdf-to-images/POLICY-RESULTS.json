@@ -1,0 +1,38 @@
+[
+  {
+    "port": 8000,
+    "exact_workload_boundaries": {
+      "edge": true,
+      "overEdge": true,
+      "page": true,
+      "overPage": true,
+      "total": true,
+      "overTotal": true
+    },
+    "actual_edge_and_24MP_exports": "passed",
+    "oversize_input_and_excess_workload_rejection": "passed",
+    "render_failure_and_retry": "passed",
+    "cancel_discards_late_encoding": "passed",
+    "reset_replace_pending_load": "passed",
+    "URL_cleanup_and_safe_drop_filename": "passed",
+    "page_errors": []
+  },
+  {
+    "port": 8001,
+    "exact_workload_boundaries": {
+      "edge": true,
+      "overEdge": true,
+      "page": true,
+      "overPage": true,
+      "total": true,
+      "overTotal": true
+    },
+    "actual_edge_and_24MP_exports": "passed",
+    "oversize_input_and_excess_workload_rejection": "passed",
+    "render_failure_and_retry": "passed",
+    "cancel_discards_late_encoding": "passed",
+    "reset_replace_pending_load": "passed",
+    "URL_cleanup_and_safe_drop_filename": "passed",
+    "page_errors": []
+  }
+]

@@ -1,0 +1,57 @@
+Source: https://github.com/ismayel-shekh/byex0.1
+Reference commit: bb3e8f91149ef35cf2e770013b79998badc92e7d
+
+Original reference CSS notices (retained for attribution; homepage libraries are not included):
+/* ==========================================================================
+   TEMPLATE.CSS — design foundation from the original template
+   ----------------------------------------------------------------------------
+   This file holds the layout, typography, responsive breakpoints, animation
+   styles and dark/light theme rules of the original website template.
+
+   Beginners: you normally do NOT need to edit this file.
+   - Brand colors, ByteX-specific styles and overrides live in bytex.css,
+     which loads AFTER this file and wins when both set the same thing.
+   - Third-party license notices below (Font Awesome, Bootstrap, the theme
+     notice) must stay in this file.
+
+   ByteX changes made here (search for "BYTEX CHANGE"):
+   - Font and image paths now start with ../ because this file moved into
+     assets/css/.
+   - Removed two WooCommerce icon fonts that loaded from the template
+     author's demo server (the shop/cart is not part of the ByteX site).
+   - Removed the template's stock-photo background (now set in bytex.css).
+   ========================================================================== */
+
+/*!
+ * Font Awesome Free 5.15.3 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */
+
+/*!
+ * Bootstrap v5.2.0-beta1 (https://getbootstrap.com/)
+ * Copyright 2011-2022 The Bootstrap Authors
+ * Copyright 2011-2022 Twitter, Inc.
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
+ */
+
+/*!
+ * Font Awesome Free 5.15.4 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */
+
+/*!
+Theme Name: Mivon
+Theme URI: https://bslthemes.com/
+Author: bslthemes
+Author URI: https://bslthemes.com/
+Description: Mivon - Creative Agency & Portfolio WordPress Theme
+Requires at least: 6.0
+Requires PHP: 7.4
+Tested up to: 7.0
+Version: 1.2.0
+License: General Public License
+License URI: http://www.gnu.org/licenses/gpl.html
+Text Domain: mivon
+Tags: full-width-template, editor-style, featured-images, sticky-post, threaded-comments, translation-ready, theme-options
+*/
+
